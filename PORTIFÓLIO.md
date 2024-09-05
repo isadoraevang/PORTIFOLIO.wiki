@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio de [Isadora]</title>
+    <title>Portfólio de Isadora</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
         <div class="container">
-            <h1>[Isadora]</h1>
+            <h1>Isadora</h1>
             <nav>
                 <ul>
                     <li><a href="#about">Sobre</a></li>
@@ -22,7 +22,7 @@
     
     <section id="about" class="container">
         <h2>Sobre Mim</h2>
-        <p>Olá! Eu sou [Isadora], uma [estudante] do novo ensino médio. Bem-vindo ao meu portfólio.</p>
+        <p>Olá! Eu sou Isadora, uma estudante do novo ensino médio. Bem-vindo ao meu portfólio.</p>
     </section>
     
     <section id="projects" class="container">
@@ -44,7 +44,7 @@
     </section>
     
     <footer>
-        <p>&copy; 2024 [Isadora]. Todos os direitos reservados.</p>
+        <p>&copy; 2024 Isadora. Todos os direitos reservados.</p>
     </footer>
 </body>
 </html>
